@@ -92,6 +92,10 @@ Tecnologias:
 - HTML
 - CSS
 - JavaScript
+- Font Awesome
+- Google Fonts
+- Google Maps
+- WhatsApp
 
 ---
 
