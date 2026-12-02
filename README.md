@@ -16,7 +16,7 @@ Transformando ideias em interfaces modernas, responsivas e intuitivas.
 
 # 🚀 Sobre mim
 
-🏫 Cursando o 4° Período, em Análise e Desenvolvimento de Sistemas - Universidade Una
+🏫 Cursando o 4° Período, em Análise e Desenvolvimento de Sistemas - Universidade Una.
 
 💻 Desenvolvedor Front-End em formação.
 
