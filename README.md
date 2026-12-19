@@ -1,4 +1,4 @@
-<!-- Iury Souza | GitHub Profile -->
+<!-- Iury Silva| GitHub Profile -->
 <div align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:153D70,100:0A66C2&height=230&section=header&text=Iury%20Souza&fontSize=62&fontColor=FFFFFF&fontAlignY=36&desc=Front-End%20Developer%20%7C%20Full%20Stack%20Journey&descSize=17&descAlignY=57&animation=fadeIn" alt="Iury Souza — Front-End Developer" />
   <br />
