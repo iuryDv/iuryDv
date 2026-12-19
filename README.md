@@ -1,6 +1,6 @@
 <!-- Iury Silva| GitHub Profile -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:153D70,100:0A66C2&height=230&section=header&text=Iury%20Souza&fontSize=62&fontColor=FFFFFF&fontAlignY=36&desc=Front-End%20Developer%20%7C%20Full%20Stack%20Journey&descSize=17&descAlignY=57&animation=fadeIn" alt="Iury Souza — Front-End Developer" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:153D70,100:0A66C2&height=230&section=header&text=Iury%20Souza&fontSize=62&fontColor=FFFFFF&fontAlignY=36&desc=Front-End%20Developer%20%7C%20Full%20Stack%20Journey&descSize=17&descAlignY=57&animation=fadeIn" alt="Iury Silva — Front-End Developer" />
   <br />
   <a href="https://github.com/iuryDv">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=Building+digital+experiences.;Clean+code.+Security.+Performance.;From+Front-End+to+Full+Stack.;Exploring+AI+Product+Engineering." alt="Building digital experiences. Clean code, security and performance. Exploring Full Stack and AI Product Engineering." />
